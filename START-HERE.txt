@@ -1,0 +1,11 @@
+S4NTOSH EDITION — PORTFOLIO WEBSITE
+
+1. Extract the entire ZIP file to a folder.
+2. Open index.html in Chrome, Edge or another modern browser.
+3. Keep the assets folder next to index.html. The video gallery needs it.
+
+The site runs locally without installation, logins or external libraries. The contact links require internet access. All 20 uploaded videos are provided as web-optimized playback copies; your original uploads were not changed. Project titles and categories are editorial labels based on the supplied filenames and representative thumbnails; you may edit them in the projects array in index.html.
+
+To publish: upload index.html and the entire assets folder to a static website host. Your website is not currently published online. Before publishing, confirm that you have permission to share the footage, music and contact information in the portfolio.
+
+Edit text, contact details, colour variables and project metadata directly in index.html. The S4 wordmark is a simple typographic placeholder created for the site, not an existing official logo. The WhatsApp links use India's +91 country code.
